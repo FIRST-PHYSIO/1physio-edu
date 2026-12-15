@@ -907,12 +907,12 @@ const GLOBAL = {
     { slug:"global-briefing", track:"global", status:"open",
       name:"해외 진출 온라인 설명회", abbr:"Briefing",
       tagline:"호주 석사와 영국 석사, 두 경로를 한 자리에서 비교합니다.",
-      format:"온라인", place:"온라인 실시간 (Zoom)", cohort:"2026년 12월 말",
-      hours:"영국 60분 + 호주 60분 + Q&A 30분", capacity:30, price:30000,
-      start:"2026-12-28", end:"2026-12-31", applyFrom:"2026-11-03", applyTo:"2026-12-27",
-      dateNote:"2026년 12월 말 (날짜 확정 후 개별 안내)",
+      format:"온라인", place:"온라인 실시간 (Zoom)", cohort:"2027년 1월 4일 (월)",
+      hours:"영국 50분 + 호주 50분 + Q&A 20분", capacity:30, price:30000,
+      start:"2027-01-04", end:"2027-01-04", applyFrom:"2026-11-03", applyTo:"2027-01-04",
+      dateNote:"2027년 1월 4일 (월) 오후 9시 – 11시",
       instructor:"영국·호주 멘토 2인", audience:["해외 진출을 고민 중인 물리치료사","물리치료학과 재학생·졸업 예정자"],
-      learn:["영국 경로 60분 · 호주 경로 60분, 각 멘토가 직접 설명","호주 석사와 영국 석사 경로의 구조적 차이","준비 기간과 총비용의 현실적인 범위","영어 시험을 언제 시작해야 하는지","지금 내 상황에서 가능한 경로가 무엇인지"] },
+      learn:["영국 경로 50분 · 호주 경로 50분, 각 멘토가 직접 설명","호주 석사와 영국 석사 경로의 구조적 차이","준비 기간과 총비용의 현실적인 범위","영어 시험을 언제 시작해야 하는지","지금 내 상황에서 가능한 경로가 무엇인지"] },
 
     { slug:"global-mentoring", track:"global", status:"open",
       name:"1:1 온라인 멘토링", abbr:"Mentoring",
@@ -980,7 +980,7 @@ const COURSES = [
     audience:["물리치료사","의사","트레이너"],
     format:"오프라인", online:false, place:"오송 퍼스트피지오 짐",
     cohort:"19기", capacity:16, price:650000,
-    applyFrom:"2026-09-01", applyTo:"2026-11-22", start:"2027-01-10", end:"2027-01-31",
+    applyFrom:"2026-09-01", applyTo:"2027-01-09", start:"2027-01-10", end:"2027-01-31",
     hours:"일요일 3회 · 회당 8시간 (총 24시간)", rating:9.9, reviews:22, instructor:"홍웅표", instructorSlug:"hong",
     schedule:[
       { day:"1주차", theme:"허리 · 엉덩관절", rows:[
@@ -1868,7 +1868,7 @@ function viewHome(){
       '<h2 class="h-m" style="margin-top:12px;color:#fff">해외에서 물리치료사로 일하고 싶다면</h2>' +
       '<p style="color:#CFE0FF;margin-top:12px;font-size:15px;max-width:46ch">' +
         "호주 물리치료 학사로 편입한 멤버와 영국 스코틀랜드에서 석사를 마친 멤버가, " +
-        "학교를 고르는 기준부터 준비 순서와 비용까지 직접 정리해 드립니다. 12월 말 온라인 설명회에서 영국과 호주 경로를 각각 한 시간씩 다룹니다.</p>" +
+        "학교를 고르는 기준부터 준비 순서와 비용까지 직접 정리해 드립니다. 1월 4일(월) 밤 9시 온라인 설명회에서 영국과 호주 경로를 각각 50분씩 다룹니다.</p>" +
       '<div class="hero__cta" style="margin-top:22px">' +
         '<a class="btn btn--accent" href="#/global" data-link>PHYSIO GLOBAL 보기</a>' +
         '<a class="btn btn--onnavy" href="#/apply?course=global-briefing" data-link>설명회 신청</a>' +
@@ -3366,7 +3366,7 @@ function viewGlobal(){
     '<div class="band" style="margin-top:56px">' +
       "<div><p class=\"eyebrow\" style=\"color:#7EA8FF\">Next step</p>" +
       '<h2 class="h-m" style="margin-top:10px;color:#fff">우선 설명회에서 만나요</h2>' +
-      '<p style="color:#CFE0FF;margin-top:10px;font-size:15px">12월 말 온라인으로 열립니다. 영국과 호주 경로를 한 시간씩 듣고, 내 상황에 맞는 쪽이 있는지부터 확인하세요.</p></div>' +
+      '<p style="color:#CFE0FF;margin-top:10px;font-size:15px">1월 4일(월) 밤 9시, 온라인으로 열립니다. 영국과 호주 경로를 각각 50분씩 듣고, 내 상황에 맞는 쪽이 있는지부터 확인하세요.</p></div>' +
       '<div style="display:flex;flex-direction:column;gap:8px">' +
         '<a class="btn btn--accent btn--block" href="#/apply?course=global-briefing" data-link>설명회 신청</a>' +
         '<a class="btn btn--onnavy btn--block" href="#/contact" data-link>먼저 문의하기</a>' +
